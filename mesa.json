@@ -1,1 +1,35 @@
-{}
+{
+  "version": "1.3",
+  "updatedAt": "2026-12-18T13:17:16.882Z",
+  "notes": "",
+  "combatants": [
+    {
+      "id": "demo-1",
+      "name": "Agente (Exemplo)",
+      "init": 18,
+      "hp": 32,
+      "hpMax": 32,
+      "pe": 8,
+      "peMax": 8,
+      "san": 16,
+      "sanMax": 16,
+      "conditions": []
+    },
+    {
+      "id": "demo-2",
+      "name": "Zumbi de Sangue (Exemplo)",
+      "init": 12,
+      "hp": 45,
+      "hpMax": 45,
+      "pe": 0,
+      "peMax": 0,
+      "san": 0,
+      "sanMax": 0,
+      "conditions": []
+    }
+  ],
+  "turnIndex": 0,
+  "round": 1,
+  "pinnedIds": [],
+  "rollHistory": []
+}
